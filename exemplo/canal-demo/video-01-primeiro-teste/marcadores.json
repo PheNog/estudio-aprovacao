@@ -1,0 +1,5 @@
+[
+  { "t": 3.2, "tipo": "insercao", "texto": "Entra a vinheta de inscrição aqui" },
+  { "t": 7.0, "tipo": "atencao", "texto": "Conferir o número falado nesta frase" },
+  { "t": 9.0, "fim": 11.5, "tipo": "corrigido", "texto": "Cena refeita depois da nota anterior" }
+]

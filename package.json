@@ -1,0 +1,13 @@
+{
+  "name": "estudio-aprovacao",
+  "version": "1.0.0",
+  "description": "Painel local para aprovar, reprovar com notas no tempo do vídeo e agendar os vídeos dos seus canais.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "notas": "node scripts/ler-notas.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

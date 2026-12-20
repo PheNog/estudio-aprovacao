@@ -1,0 +1,8 @@
+{
+  "nome": "Estúdio",
+  "porta": 4600,
+  "motivos": ["Voz", "Texto", "Visual", "Ritmo", "Som", "Identidade do canal"],
+  "canais": [
+    { "id": "canal-demo", "nome": "Canal de exemplo", "raiz": "./exemplo/canal-demo" }
+  ]
+}

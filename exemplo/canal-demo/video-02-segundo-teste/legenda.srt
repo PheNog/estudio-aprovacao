@@ -1,0 +1,11 @@
+1
+00:00:00,500 --> 00:00:03,000
+Esta é a primeira frase do vídeo
+
+2
+00:00:03,200 --> 00:00:06,500
+Aqui entra a segunda frase da narração
+
+3
+00:00:06,800 --> 00:00:11,500
+E esta fecha o vídeo de exemplo
